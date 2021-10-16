@@ -1,7 +1,7 @@
 # [👾 Inha Venture Club Wiki 👾](https://github.com/Inha-Venture-Club/Inha-Venture-Club.github.io/wiki)
 * **0️⃣ 초기 설정**
    * 프로젝트 clone하기
-   * 프로젝트 권한 요청하기
+   * [프로젝트 권한 요청하기](https://github.com/Inha-Venture-Club/Inha-Venture-Club.github.io/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B6%8C%ED%95%9C-%EC%9A%94%EC%B2%AD%ED%95%98%EA%B8%B0)
 * **1️⃣ 기본 설정**
    * 멤버로 합류하기
 * **2️⃣ 게시글 작성하기**
